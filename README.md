@@ -1,27 +1,66 @@
-# Florian Pfleiderer
+## Hi there, I'm Florian!
 
-I’m a robotics software engineer at **Agile Robots SE** in Munich, Germany. I build learning-based control systems for real robots.
+<p><em>
+I’m a robotics software engineer at <a href="https://www.agile-robots.com/en/">Agile Robots SE</a> in Munich, where I build learning-based control systems for real robots.<br>
+I hold an MSc in Computer Science from the <a href="https://www.st-andrews.ac.uk/">University of St Andrews</a> and a BSc in Electrical Engineering and Information Technology from <a href="https://www.tuwien.at/en/">TU Wien</a>. At <a href="https://www.tuwienracing.at/">TU Wien Racing</a>, I led software development for our race car’s electronic control unit.
+</em></p>
 
-[Website](https://www.florianpfleiderer.at/) · [Papers and theses](https://www.florianpfleiderer.at/writing) · [LinkedIn](https://www.linkedin.com/in/fpfleiderer/) · [Email](mailto:florian@pfleiderer.at)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fpfleiderer/)
+[![GitHub followers](https://img.shields.io/github/followers/florianpfleiderer?label=Follow&style=social)](https://github.com/florianpfleiderer)
+&nbsp; [Website](https://www.florianpfleiderer.at/) · [Papers & theses](https://www.florianpfleiderer.at/writing)
 
-## Selected projects
+### 🌱 A few of my favourite projects
 
-- **[rostop](https://github.com/florianpfleiderer/rostop)** is a Rust terminal monitor for ROS 2. Inspect topic rates, bandwidth, jitter and message fields over SSH. Try `rostop --demo` to explore simulated traffic.
-- **[TSSAgent](https://github.com/florianpfleiderer/TSSAgent)** compares Transformer and recurrent world models for cloth flattening. I used model predictive control to plan where to pick and place the fabric.
-- **[robot_control_sim](https://github.com/florianpfleiderer/robot_control_sim)** is a 2D simulator in C++17 and ROS 2. Switch between PID and model predictive controllers to see how they handle disturbances with Kalman state estimation.
+<img align="right" src="assets/cloth-former.png" width="150" alt="Simulated cloth manipulation sequences">
 
-I also contributed Docker support to [Point-SLAM](https://github.com/eriksandstroem/Point-SLAM/pull/34) and [SceneRF](https://github.com/astra-vision/SceneRF/pull/32).
+**[TSSAgent](https://github.com/florianpfleiderer/TSSAgent)** · *World models · PyTorch · Robotics*
 
-## Research
+For my MSc, I built a Transformer world model that predicts how fabric moves. TSSAgent uses it to plan a sequence of grasps that flattens a garment.
 
-**MSc in Computer Science · University of St Andrews, 2025**
+<br clear="right">
 
-I compared Transformer and recurrent world models for cloth flattening on recorded simulation trajectories. My best Transformer variant achieved 0.596 mean normalised cloth coverage versus 0.445 for PlaNet-ClothPick. Planning took longer and mean reward was lower.
+<img align="right" src="assets/arhs.png" width="150" alt="Autonomous robot hockey project">
 
-**BSc in Electrical Engineering and Information Technology · TU Wien, 2024**
+**[Autonomous Robot Hockey System](https://github.com/florianpfleiderer/ARHS)** · *ROS · Sensor fusion · OpenCV*
 
-I [evaluated CYWS-3D](https://github.com/florianpfleiderer/CYWS3D-pipeline) on five indoor scenes from ObChange. It detected some objects that 3D reconstruction missed near surface edges, but struggled with small objects. Overall F1 was 0.35 versus 0.72 for the baseline at an IoU threshold of 0.5.
+Our team fused LiDAR and Kinect data to locate pucks and goals. A state machine turns that view of the rink into decisions about which puck to pursue and when to release it.
 
-## TU Wien Racing
+<br clear="right">
 
-From March 2022 to October 2023, I worked on lap-time simulation and led software development for the race car’s STM32-based electronic control unit. In March 2023, TU Wien Racing [ranked 22nd of 279 teams worldwide](https://www.tuwienracing.at/post/edge-unboxed-der-weg-nach-ganz-oben) in Formula Student Electric.
+<img align="right" src="assets/rostop.svg" width="150" alt="rostop terminal with simulated ROS 2 topic traffic">
+
+**[rostop](https://github.com/florianpfleiderer/rostop)** · *Rust · ROS 2*
+
+I built an `htop` for ROS 2. Spot irregular topic rates, track bandwidth and inspect individual messages over SSH. Try `rostop --demo` without a robot.
+
+<br clear="right">
+
+### 🔭 Open source
+
+I added Docker support to two 3D vision projects to make them easier to run locally. See my merged PRs for [Point-SLAM #34](https://github.com/eriksandstroem/Point-SLAM/pull/34) and [SceneRF #32](https://github.com/astra-vision/SceneRF/pull/32).
+
+### 💡 A little more about me...
+
+<img align="right" src="https://github-readme-stats-florians-projects-89ef2818.vercel.app/api/top-langs/?username=florianpfleiderer&layout=compact&exclude_repo=github-readme-stats,florianpfleiderer.github.io&size_weight=0.5&count_weight=0.5&langs_count=6&hide=jupyter%20notebook,javascript,HTML,CSS,PHP,hack,scss,nsis,tex,just,shell,Svelte,TypeScript" width="300" alt="Most used languages across my selected GitHub repositories">
+
+**Programming languages**
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
+![Erlang](https://img.shields.io/badge/Erlang-A90533?style=for-the-badge&logo=erlang&logoColor=white)
+
+**Tools and frameworks**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+<br clear="right">
+
+### 📫 How to reach me
+
+[florian@pfleiderer.at](mailto:florian@pfleiderer.at) · [LinkedIn](https://www.linkedin.com/in/fpfleiderer/)
