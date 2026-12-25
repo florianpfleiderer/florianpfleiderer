@@ -5,9 +5,9 @@ I’m a robotics software engineer at <a href="https://www.agile-robots.com/en/"
 I hold an MSc in Computer Science from the <a href="https://www.st-andrews.ac.uk/">University of St Andrews</a> and a BSc in Electrical Engineering and Information Technology from <a href="https://www.tuwien.at/en/">TU Wien</a>. At <a href="https://www.tuwienracing.at/">TU Wien Racing</a>, I led software development for our race car’s electronic control unit.
 </em></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fpfleiderer/)
-[![GitHub followers](https://img.shields.io/github/followers/florianpfleiderer?label=Follow&style=social)](https://github.com/florianpfleiderer)
-&nbsp; [Website](https://www.florianpfleiderer.at/) · [Papers & theses](https://www.florianpfleiderer.at/writing)
+[![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fpfleiderer/)
+[![GitHub florianpfleiderer](https://img.shields.io/github/followers/florianpfleiderer?label=follow&style=social)](https://github.com/florianpfleiderer)
+[![Website](https://img.shields.io/website-up-down-green-red/http/shields.io.svg)](https://florianpfleiderer.at/)
 
 ### 🌱 A few of my favourite projects
 
