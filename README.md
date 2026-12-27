@@ -1,8 +1,7 @@
 ## Hi there, I'm Florian!
 
 <p><em>
-I’m a robotics software engineer at <a href="https://www.agile-robots.com/en/">Agile Robots SE</a> in Munich, where I build learning-based control systems for real robots.<br>
-I hold an MSc in Computer Science from the <a href="https://www.st-andrews.ac.uk/">University of St Andrews</a> and a BSc in Electrical Engineering and Information Technology from <a href="https://www.tuwien.at/en/">TU Wien</a>. At <a href="https://www.tuwienracing.at/">TU Wien Racing</a>, I led software development for our race car’s electronic control unit.
+I’m a robotics software engineer at <a href="https://www.agile-robots.com/en/">Agile Robots SE</a> in Munich, where I build learning-based control systems for real robots. I hold an MSc in Computer Science from the <a href="https://www.st-andrews.ac.uk/">University of St Andrews</a> and a BSc in Electrical Engineering and Information Technology from <a href="https://www.tuwien.at/en/">TU Wien</a>. At <a href="https://www.tuwienracing.at/">TU Wien Racing</a>, I led software development for our race car’s electronic control unit.
 </em></p>
 
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fpfleiderer/)
